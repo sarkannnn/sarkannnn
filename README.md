@@ -32,6 +32,8 @@
 
 ## GitHub
 
+<img src="stats.svg" alt="GitHub stats" width="100%">
+
 <img src="snake.svg" alt="Contribution snake" width="100%">
 
 ## About
