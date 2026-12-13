@@ -4,10 +4,24 @@
 
 <br>
 
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-serkann.com-22d3ee?style=flat-square&labelColor=0a1016)](https://serkann.com)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-Sarkan%20Mammadov-38bdf8?style=flat-square&logo=linkedin&labelColor=0a1016)](https://linkedin.com/in/LINKEDIN_ADIN)
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-serkann.com-22d3ee?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=0a1016)](https://serkann.com)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-Sarkan%20Mammadov-38bdf8?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0a1016)](https://www.linkedin.com/in/sarkan-mammadov-475113231/)
+[![Huawei](https://img.shields.io/badge/HUAWEI-HCIA--AI%20V3.5-34d399?style=for-the-badge&logo=huawei&logoColor=white&labelColor=0a1016)](https://e.huawei.com/en/talent)
 
 </div>
+
+```rust
+let serkan = Engineer {
+    role:     "Software & AI Engineer",
+    phd:      "Computer Engineering @ Düzce University (2025 →)",
+    msc:      "Computer Engineering @ Düzce University (2023–2025)",
+    focus:    ["Laravel Systems", "Server Administration", "Machine Learning"],
+    building: ["Distance Learning System", "Scientific Journal Platforms"],
+    stack:    ["PHP", "Python", "Java", "C++"],
+};
+```
+
+<img src="highlights.svg" alt="Highlights" width="100%">
 
 ## Research & Projects
 
