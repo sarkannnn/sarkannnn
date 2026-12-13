@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="banner2.svg" alt="Sərkan Məmmədov - Software & AI Engineer" width="100%">
+<img src="banner3.svg" alt="Sərkan Məmmədov - Software & AI Engineer" width="100%">
 
 <br>
 
