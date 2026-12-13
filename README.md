@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="banner2.svg" alt="Sərkan Məmmədov - Software & AI Engineer" width="100%">
+<img src="banner3.svg" alt="Sərkan Məmmədov - Software & AI Engineer" width="100%">
 
 <br>
 
@@ -13,16 +13,16 @@
 
 <table>
 <tr>
-<td width="50%"><a href="https://distant.ndu.edu.az"><img src="card1.svg" alt="Distance Learning System"></a></td>
-<td width="50%"><a href="https://webinar.ndu.edu.az"><img src="card2.svg" alt="Webinar Portal"></a></td>
+<td width="50%"><a href="https://distant.ndu.edu.az"><img src="project1.svg" alt="Distance Learning System"></a></td>
+<td width="50%"><a href="https://webinar.ndu.edu.az"><img src="project2.svg" alt="Webinar Portal"></a></td>
 </tr>
 <tr>
-<td width="50%"><a href="https://jurnal.ndu.edu.az"><img src="card3.svg" alt="Journal Systems"></a></td>
-<td width="50%"><a href="https://library.ndu.edu.az"><img src="card4.svg" alt="Library System"></a></td>
+<td width="50%"><a href="https://jurnal.ndu.edu.az"><img src="project3.svg" alt="Journal Systems"></a></td>
+<td width="50%"><a href="https://library.ndu.edu.az"><img src="project4.svg" alt="Library System"></a></td>
 </tr>
 <tr>
-<td width="50%"><img src="card5.svg" alt="Düzce University Library Project"></td>
-<td width="50%"><a href="https://serkann.com"><img src="card6.svg" alt="Official Websites"></a></td>
+<td width="50%"><img src="project5.svg" alt="Düzce University Library Project"></td>
+<td width="50%"><a href="https://serkann.com"><img src="project6.svg" alt="Official Websites"></a></td>
 </tr>
 </table>
 
