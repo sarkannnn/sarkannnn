@@ -118,6 +118,23 @@ let serkan = Engineer {
 
 </div>
 
+## Copyrights
+
+<div align="center">
+
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://distant.ndu.edu.az"><img src="copyright1.svg" alt="Distance Learning System software copyright" width="100%"></a>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://webinar.ndu.edu.az"><img src="copyright2.svg" alt="Webinar Portal software copyright" width="100%"></a>
+    </td>
+  </tr>
+</table>
+
+</div>
+
 ## GitHub Activity
 
 <div align="center">
