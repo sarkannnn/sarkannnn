@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="banner4.svg" alt="Sərkan Məmmədov - Software & AI Engineer" width="100%">
+<img src="banner5.svg" alt="Sərkan Məmmədov - Lecturer · Software & AI Engineer" width="100%">
 
 <br>
 
@@ -13,7 +13,7 @@
 
 ```rust
 let serkan = Engineer {
-    role:     "Software & AI Engineer",
+    role:     "Lecturer · Software & AI Engineer",
     phd:      "Computer Engineering @ Düzce University (2025 →)",
     msc:      "Computer Engineering @ Düzce University (2023–2025)",
     focus:    ["Laravel Systems", "Server Administration", "Machine Learning"],
