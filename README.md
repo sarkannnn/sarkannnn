@@ -2,7 +2,6 @@
 
 <img src="banner4.svg" alt="Sərkan Məmmədov - Software & AI Engineer" width="100%">
 
-
 <br>
 
 [![Portfolio](https://img.shields.io/badge/PORTFOLIO-serkann.com-22d3ee?style=flat-square&labelColor=0a1016)](https://serkann.com)
@@ -33,7 +32,7 @@
 
 ## GitHub
 
-<img src="https://raw.githubusercontent.com/sarkannnn/sarkannnn/output/snake.svg" alt="Contribution snake" width="100%">
+<img src="snake.svg" alt="Contribution snake" width="100%">
 
 ## About
 
