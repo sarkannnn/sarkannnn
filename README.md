@@ -41,7 +41,7 @@ let serkan = Engineer {
 </tr>
 <tr>
 <td width="50%"><a href="https://jurnal.ndu.edu.az"><img src="journal3.svg" alt="NDU Scientific Works"></a></td>
-<td width="50%"><a href="https://serkann.com"><img src="project6.svg" alt="Official Websites"></a></td>
+<td width="50%"><a href="https://it.ndu.edu.az"><img src="project6.svg" alt="Official Websites"></a></td>
 </tr>
 </table>
 
