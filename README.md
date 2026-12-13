@@ -40,7 +40,7 @@ let serkan = Engineer {
 
 <div align="center">
 
-<img src="techstack.svg?v=2" alt="Tech Stack" width="100%">
+<img src="techstack2.svg" alt="Tech Stack" width="100%">
 
 </div>
 
