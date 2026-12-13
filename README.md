@@ -139,11 +139,11 @@ let serkan = Engineer {
 
 <div align="center">
 
-<img src="stats.svg?v=5" alt="GitHub Activity and Top Languages" width="100%">
+<img src="stats.svg?v=6" alt="GitHub Activity and Top Languages" width="100%">
 
 <br>
 
-<img src="snake.svg?v=5" alt="Contribution snake" width="100%">
+<img src="snake.svg?v=6" alt="Contribution snake" width="100%">
 
 <br>
 
