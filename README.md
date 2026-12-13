@@ -40,7 +40,7 @@ let serkan = Engineer {
 
 <div align="center">
 
-<img src="techstack.svg" alt="Tech Stack" width="100%">
+<img src="techstack.svg?v=2" alt="Tech Stack" width="100%">
 
 </div>
 
@@ -54,15 +54,7 @@ let serkan = Engineer {
       <a href="https://github.com/sarkannnn/az_ocr_bm606"><img src="ocr.svg" alt="Azerbaijani OCR" width="100%"></a>
     </td>
     <td width="50%" align="center">
-      <a href="https://github.com/sarkannnn/bm618-ges-inventory-attention"><img src="ges.svg" alt="Solar Inventory Attention" width="100%"></a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center">
-      <a href="https://github.com/sarkannnn/atmos41-deep-learning"><img src="atmos.svg" alt="Temperature Forecasting" width="100%"></a>
-    </td>
-    <td width="50%" align="center">
-      <a href="https://doi.org/10.3390/app15073792"><img src="project5.svg" alt="Düzce University Smart Library" width="100%"></a>
+      <a href="https://github.com/sarkannnn/beehive-nectar-flow-prediction"><img src="beehive.svg" alt="Beehive Nectar Flow Prediction" width="100%"></a>
     </td>
   </tr>
   <tr>
@@ -78,7 +70,15 @@ let serkan = Engineer {
       <img src="project4.svg" alt="Scientific Library System" width="100%">
     </td>
     <td width="50%" align="center">
-      <a href="https://it.ndu.edu.az"><img src="project6.svg" alt="University Department Sites" width="100%"></a>
+      <a href="https://doi.org/10.3390/app15073792"><img src="project5.svg" alt="Düzce University Smart Library" width="100%"></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://github.com/sarkannnn/atmos41-deep-learning"><img src="atmos.svg" alt="Temperature Forecasting" width="100%"></a>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://github.com/sarkannnn/bm618-ges-inventory-attention"><img src="ges.svg" alt="Solar Inventory Attention" width="100%"></a>
     </td>
   </tr>
   <tr>
@@ -90,8 +90,11 @@ let serkan = Engineer {
     </td>
   </tr>
   <tr>
-    <td colspan="2" align="center">
-      <a href="https://jurnal.ndu.edu.az"><img src="journal3.svg" alt="NDU Scientific Works" width="50%"></a>
+    <td width="50%" align="center">
+      <a href="https://jurnal.ndu.edu.az"><img src="journal3.svg" alt="NDU Scientific Works" width="100%"></a>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://it.ndu.edu.az"><img src="project6.svg" alt="University Department Sites" width="100%"></a>
     </td>
   </tr>
 </table>
