@@ -125,10 +125,10 @@ let serkan = Engineer {
 <table>
   <tr>
     <td width="50%" align="center">
-      <a href="https://distant.ndu.edu.az"><img src="copyright-distant-en.svg" alt="Distance Learning System software copyright" width="100%"></a>
+      <a href="https://distant.ndu.edu.az"><img src="copyright-distant-sm.svg" alt="Distance Learning System software copyright" width="100%"></a>
     </td>
     <td width="50%" align="center">
-      <a href="https://webinar.ndu.edu.az"><img src="copyright-webinar-en.svg" alt="Webinar Portal software copyright" width="100%"></a>
+      <a href="https://webinar.ndu.edu.az"><img src="copyright-webinar-sm.svg" alt="Webinar Portal software copyright" width="100%"></a>
     </td>
   </tr>
 </table>
