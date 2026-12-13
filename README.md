@@ -32,11 +32,15 @@ let serkan = Engineer {
 <td width="50%"><a href="https://webinar.ndu.edu.az"><img src="project2.svg" alt="Webinar Portal"></a></td>
 </tr>
 <tr>
-<td width="50%"><a href="https://jurnal.ndu.edu.az"><img src="project3.svg" alt="Journal Systems"></a></td>
 <td width="50%"><a href="https://library.ndu.edu.az"><img src="project4.svg" alt="Library System"></a></td>
+<td width="50%"><img src="project5.svg" alt="Düzce University Library Project"></td>
 </tr>
 <tr>
-<td width="50%"><img src="project5.svg" alt="Düzce University Library Project"></td>
+<td width="50%"><a href="https://jurnal-tei.nsu.edu.az"><img src="journal1.svg" alt="Natural Resources Institute Journal"></a></td>
+<td width="50%"><a href="https://jurnal-bio.nsu.edu.az"><img src="journal2.svg" alt="Bioresources Institute Journal"></a></td>
+</tr>
+<tr>
+<td width="50%"><a href="https://jurnal.ndu.edu.az"><img src="journal3.svg" alt="NDU Scientific Works"></a></td>
 <td width="50%"><a href="https://serkann.com"><img src="project6.svg" alt="Official Websites"></a></td>
 </tr>
 </table>
