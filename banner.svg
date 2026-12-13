@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 300" width="1000" height="300">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0a1016"/><stop offset="1" stop-color="#101a24"/></linearGradient>
+<radialGradient id="glow" cx="0.8" cy="0.3" r="0.6"><stop offset="0" stop-color="#22d3ee" stop-opacity="0.18"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/></radialGradient></defs>
+<rect width="1000" height="300" rx="16" fill="url(#bg)"/><rect width="1000" height="300" rx="16" fill="url(#glow)"/>
+<g stroke="#38bdf8" stroke-opacity="0.35" fill="none" stroke-width="1.5">
+<line x1="610" y1="80" x2="800" y2="110"/><line x1="800" y1="110" x2="690" y2="165"/><line x1="690" y1="165" x2="820" y2="215"/><line x1="820" y1="215" x2="720" y2="255"/><line x1="800" y1="110" x2="930" y2="70"/>
+<line x1="610" y1="80" x2="800" y2="110" stroke="#22d3ee" stroke-opacity="1" stroke-width="2" stroke-dasharray="8 8"><animate attributeName="stroke-dashoffset" from="32" to="0" dur="2s" repeatCount="indefinite"/></line>
+<line x1="690" y1="165" x2="820" y2="215" stroke="#f87171" stroke-opacity="1" stroke-width="2" stroke-dasharray="8 8"><animate attributeName="stroke-dashoffset" from="32" to="0" dur="2s" repeatCount="indefinite"/></line></g>
+<g font-family="'SF Mono',Consolas,'Courier New',monospace" font-size="12" fill="#cbd5e1">
+<rect x="560" y="66" width="100" height="28" rx="8" fill="#0b1118" stroke="#22d3ee"/><text x="610" y="84" text-anchor="middle">route('/api')</text>
+<rect x="750" y="96" width="100" height="28" rx="8" fill="#0b1118" stroke="#38bdf8"/><text x="800" y="114" text-anchor="middle">Auth::user()</text>
+<rect x="640" y="151" width="100" height="28" rx="8" fill="#0b1118" stroke="#38bdf8"/><text x="690" y="169" text-anchor="middle">if (role == 'admin')</text>
+<rect x="770" y="201" width="100" height="28" rx="8" fill="#0b1118" stroke="#f87171"/><text x="820" y="219" text-anchor="middle">model.fit(X, y)</text>
+<rect x="670" y="241" width="100" height="28" rx="8" fill="#0b1118" stroke="#38bdf8"/><text x="720" y="259" text-anchor="middle">deploy(ssh)</text></g>
+<circle cx="930" cy="70" r="6" fill="#22d3ee"><animate attributeName="r" values="4;8;4" dur="2.5s" repeatCount="indefinite"/></circle>
+<text x="50" y="100" font-family="'Segoe UI',Arial,sans-serif" font-size="56" font-weight="800" fill="#f1f5f9">Sərkan Məmmədov</text>
+<text x="50" y="140" font-family="'SF Mono',Consolas,'Courier New',monospace" font-size="19" fill="#e2e8f0"><tspan fill="#22d3ee">❯</tspan> Software &amp; AI Engineer</text>
+<text x="50" y="185" font-family="'Segoe UI',Arial,sans-serif" font-size="17" fill="#94a3b8">Laravel-based web systems, server administration and machine learning.</text>
+<text x="50" y="208" font-family="'Segoe UI',Arial,sans-serif" font-size="17" fill="#94a3b8">Built 10+ production platforms for Nakhchivan State University.</text>
+<line x1="50" y1="245" x2="480" y2="245" stroke="#334155"/>
+<text x="50" y="270" font-family="'SF Mono',Consolas,'Courier New',monospace" font-size="12" fill="#e2e8f0"><tspan fill="#22d3ee">PhD</tspan> Düzce University    <tspan fill="#22d3ee">HUAWEI</tspan> HCIA-AI    <tspan fill="#22d3ee">COPYRIGHTS</tspan> 2</text>
+</svg>
