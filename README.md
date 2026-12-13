@@ -36,9 +36,6 @@
 
 ## About
 
-- Engineer at Nakhchivan State University IT Department, building e-learning, journal and library platforms
-- Lecturer in the Faculty of Architecture and Engineering
-- PhD student in Computer Engineering, Düzce University
-- Huawei HCIA-AI V3.5 certified · 2 software copyrights (2026)
+<img src="about.svg" alt="About" width="100%">
 
 <div align="center"><img src="footer.svg" alt="thanks for visiting" width="100%"></div>
