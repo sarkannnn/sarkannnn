@@ -6,6 +6,7 @@
 
 [![Portfolio](https://img.shields.io/badge/PORTFOLIO-serkann.com-22d3ee?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=0a1016)](https://serkann.com)
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-Sarkan%20Mammadov-38bdf8?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0a1016)](https://www.linkedin.com/in/sarkan-mammadov-475113231/)
+[![Google Scholar](https://img.shields.io/badge/GOOGLE%20SCHOLAR-Publications-a78bfa?style=for-the-badge&logo=googlescholar&logoColor=white&labelColor=0a1016)](https://scholar.google.com/citations?user=GiaV6IQAAAAJ)
 [![Huawei](https://img.shields.io/badge/HUAWEI-HCIA--AI%20V3.5-34d399?style=for-the-badge&logo=huawei&logoColor=white&labelColor=0a1016)](https://e.huawei.com/en/talent)
 
 </div>
@@ -37,6 +38,15 @@ let serkan = Engineer {
 <tr>
 <td width="50%"><img src="project5.svg" alt="Düzce University Library Project"></td>
 <td width="50%"><a href="https://serkann.com"><img src="project6.svg" alt="Official Websites"></a></td>
+</tr>
+</table>
+
+## Publications
+
+<table>
+<tr>
+<td width="50%"><a href="https://doi.org/10.3390/app15073792"><img src="paper1.svg" alt="A User-Centric Smart Library System: IoT-Driven Environmental Monitoring and ML-Based Optimization with Future Fog-Cloud Architecture"></a></td>
+<td width="50%"><a href="https://jurnal.ndu.edu.az/articles/740-iot-esasli-agilli-ki-tabxana-muhi-tleri-nde-sensor-ehemi-yyeti-ni-n-i-nterpretasi-yasi-ve-masin-oyrenmesi-modelleri-ni-n-hesablama-semereli-li-yi-ni-n-muqayi-seli-tehli-li"><img src="paper2.svg" alt="Interpretation of Sensor Importance and Comparative Analysis of Computational Efficiency of Machine Learning Models in IoT-Based Smart Library Environments"></a></td>
 </tr>
 </table>
 
