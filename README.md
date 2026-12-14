@@ -143,7 +143,7 @@ let serkan = Engineer {
 
 <br>
 
-<img src="snake.svg?v=6" alt="Contribution snake" width="100%">
+<img src="https://raw.githubusercontent.com/sarkannnn/sarkannnn/output/snake.svg" alt="Contribution snake" width="100%">
 
 <br>
 
