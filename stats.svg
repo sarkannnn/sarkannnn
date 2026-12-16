@@ -17,7 +17,7 @@ text{font-family:'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif}
 <rect x="448" y="16" width="416" height="238" rx="12" fill="#0f1620" stroke="#1f2a37"/>
 <circle cx="40" cy="46" r="4" fill="#22d3ee" class="dot"/>
 <text x="52" y="51" class="title">GitHub Activity</text>
-<text data-stat="total" x="44" y="104" class="big">4,022</text><text x="44" y="124" class="lab">contributions this year</text><text data-stat="active" x="244" y="104" class="big">325</text><text x="244" y="124" class="lab">active days</text><text data-stat="longest" x="44" y="174" class="big">132 days</text><text x="44" y="194" class="lab">longest streak</text><text data-stat="current" x="244" y="174" class="big">67 days</text><text x="244" y="194" class="lab">current streak</text>
+<text data-stat="total" x="44" y="104" class="big">4,050</text><text x="44" y="124" class="lab">contributions this year</text><text data-stat="active" x="244" y="104" class="big">325</text><text x="244" y="124" class="lab">active days</text><text data-stat="longest" x="44" y="174" class="big">132 days</text><text x="44" y="194" class="lab">longest streak</text><text data-stat="current" x="244" y="174" class="big">67 days</text><text x="244" y="194" class="lab">current streak</text>
 <text x="44" y="236" class="note">23 repos  ·  1 follower</text>
 <circle cx="472" cy="46" r="4" fill="#22d3ee" class="dot"/>
 <text x="484" y="51" class="title">Top Languages</text>
